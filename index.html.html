@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usharama D-Mart</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #ff512f, #dd2476);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #ff9a00;
+      padding: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #333;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1586201375761-83865001e17d?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .section h2 {
+      color: #dd2476;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #f9f9f9;
+      border-radius: 12px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+    .card h3 {
+      color: #ff512f;
+      margin: 10px 0;
+    }
+    footer {
+      background: linear-gradient(90deg, #dd2476, #ff512f);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Usharama D-Mart</h1>
+    <p>Your One-Stop Shop for Everything!</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#offers">Offers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section class="hero" id="home">
+    Welcome to Usharama D-Mart
+  </section>
+  <section class="section" id="products">
+    <h2>Our Products</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1617196039897-8f4e9fef0d37?auto=format&fit=crop&w=600&q=80" alt="Groceries">
+        <h3>Groceries</h3>
+        <p>Fresh and quality products for your daily needs.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600185365483-26d2d60a1af2?auto=format&fit=crop&w=600&q=80" alt="Electronics">
+        <h3>Electronics</h3>
+        <p>Affordable gadgets and home appliances.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600180758895-94029d0e9181?auto=format&fit=crop&w=600&q=80" alt="Clothing">
+        <h3>Clothing</h3>
+        <p>Trendy and vibrant outfits for all occasions.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="offers">
+    <h2>Special Offers</h2>
+    <p>🎉 Big Festive Discounts Coming Soon! Stay Tuned! 🎉</p>
+  </section>
+  <section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@usharamadmart.com | Phone: +91 98765 43210</p>
+  </section>
+  <footer>
+    <p>© 2025 Usharama D-Mart. All rights reserved.</p>
+  </footer>
+</body>
+</html>
